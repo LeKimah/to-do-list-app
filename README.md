@@ -1,12 +1,66 @@
-# React + Vite
+✅ To-Do List App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyecto personal de aplicación de gestión de tareas desarrollado con React, enfocado en la práctica de componentes, manejo de estado y lógica del lado del cliente.
 
-Currently, two official plugins are available:
+🚀 Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Aplicación web que permite crear, visualizar y eliminar tareas de una lista. El proyecto fue desarrollado como parte del proceso de aprendizaje de React, reforzando conceptos fundamentales del desarrollo frontend moderno.
 
-## Expanding the ESLint configuration
+🧩 Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Agregar nuevas tareas
+
+Visualizar lista de tareas
+
+Eliminar tareas
+
+Actualización dinámica de la interfaz
+
+🛠️ Tecnologías utilizadas
+
+Frontend
+
+React
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS3
+
+Otras herramientas
+
+GitHub
+
+Requisitos
+
+Node.js
+
+npm
+
+Pasos
+
+Clonar el repositorio
+
+git clone https://github.com/LeKimah/to-do-list-app.git
+
+Instalar dependencias
+
+npm install
+
+Ejecutar la aplicación
+
+npm start
+
+📎 Enlaces
+
+Repositorio: https://github.com/LeKimah/to-do-list-app
+
+👤 Autor
+
+Franco Lanaro
+Desarrollador Full-Stack Junior (MERN)
+
+GitHub: https://github.com/LeKimah
+
+LinkedIn: https://www.linkedin.com/in/franco-lanaro-688768144/
